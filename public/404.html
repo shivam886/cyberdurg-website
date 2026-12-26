@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CyberDurg</title>
+    <script>
+      // GitHub Pages SPA fallback: save intended path & redirect back to root index.html
+      (function () {
+        var l = window.location;
+        var hasCname = l.hostname === 'cyberdurg.in' || l.hostname === 'www.cyberdurg.in';
+        var base = hasCname ? '/' : '/' + (l.pathname.split('/')[1] || '') + '/';
+        if (!hasCname && l.hostname.endsWith('github.io') === false) base = '/';
+        sessionStorage.setItem('gh_spa_redirect', l.pathname + l.search + l.hash);
+        l.replace(l.origin + base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
